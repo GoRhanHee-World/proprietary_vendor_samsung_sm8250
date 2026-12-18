@@ -29,6 +29,14 @@ jobs:
             csc : "KOO"
             omc : "OKR"
             imei : "352651110496241"  
+          - model : "SM-N981N"
+            csc : "KOO"
+            omc : "OKR"
+            imei : "358660700350829"
+          - model : "SM-N986N"
+            csc : "KOO"
+            omc : "OKR"
+            imei : "355858110500024"
 
     steps:
       - name: Checkout repo
